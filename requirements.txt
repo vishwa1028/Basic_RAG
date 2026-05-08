@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-qdrant
+qdrant-client
+fastembed
+langchain-huggingface
+langchain-google-genai
+pymupdf
+pymupdf4llm
+sentence-transformers
+python-dotenv
+streamlit
+nlp
