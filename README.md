@@ -26,14 +26,14 @@ The goal of this project was to understand how modern RAG systems work end-to-en
 
 ## 🚀 Features
 
-- 📄 PDF Upload & Processing
-- 🧠 Embedding Generation with HuggingFace
-- 🔍 Semantic Search using Qdrant
-- 🤖 Gemini-powered Responses
-- 😊 Sentiment Analysis with NLTK
-- 🔑 Keyword Extraction
-- 📚 Retrieved Chunk Visualization
-- 🎨 Interactive Streamlit Interface
+-  PDF Upload & Processing
+-  Embedding Generation with HuggingFace
+-  Semantic Search using Qdrant
+-  Gemini-powered Responses
+-  Sentiment Analysis with NLTK
+-  Keyword Extraction
+- Retrieved Chunk Visualization
+-  Interactive Streamlit Interface
 
 ---
 
